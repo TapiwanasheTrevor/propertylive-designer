@@ -1,0 +1,7 @@
+{
+  "name": "PropertyLive Smart House Designer",
+  "description": "A full-stack house design, visualization, and costing engine for the African real estate market. Design in 2D, visualize in 3D, and get AI-powered BOQ estimates.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
